@@ -1,0 +1,12 @@
+# Ignorar arquivos compilados do Java
+*.class
+
+# Ignorar pastas de build e logs
+bin/
+out/
+*.log
+docs/
+# Ignorar configurações das IDE (VS Code&&Intelij 
+.vscode/
+.idea
+poo-vscode.iml
