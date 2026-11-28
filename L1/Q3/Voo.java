@@ -5,7 +5,7 @@ public class Voo {
 
     private int numeroVoo;
     private Data data;
-    private boolean[] ocupadas = new boolean[100];
+    protected boolean[] ocupadas = new boolean[100];
 
     public Voo(int numeroVoo, Data data) {
         this.numeroVoo = numeroVoo;
@@ -40,7 +40,7 @@ public class Voo {
     public int getVoo() {return this.numeroVoo;}
     public Data getData() {return this.data;}
 
-    @Override 
+    @Override
     public Voo clone() {
         Voo copia = new Voo(this.numeroVoo, this.data.clone());
         copia.ocupadas = this.ocupadas.clone();
