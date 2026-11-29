@@ -20,4 +20,23 @@ public class CaminhaoBeta extends Caminhao{
         this.carga[this.qtdAtual] = p;
         this.qtdAtual++;
     }
+
+    @Override
+    public int getCapacidadeTotal() {
+        int total = 0;
+        for(int i=0;i<this.qtdAtual;i++) total+=this.carga[i].getCapacidade();
+        return total;
+    }
+
+    @Override
+    public String getTipoCaminhao() {
+        return "Beta";
+    }
+
+    @Override
+    public String getListaPluviometros() {
+        String lista = "";
+        for(int i=0;i<this.qtdAtual;i++) lista+=this.carga[i].getTipo() + " ";
+        return lista;
+    }
 }

@@ -23,4 +23,23 @@ public class CaminhaoAlfa extends Caminhao {
         }
     }
 
+    @Override
+    public int getCapacidadeTotal() {
+        int total = 0;
+        for(int i=0;i<this.qtdAtual;i++) total+=this.carga[i].getCapacidade();
+        return total;
+    }
+
+    @Override
+    public String getTipoCaminhao() {
+        return "Alfa";
+    }
+
+    @Override
+    public String getListaPluviometros() {
+        String lista = "";
+        for(int i=0;i<this.qtdAtual;i++) lista+=this.carga[i].getTipo() + " ";
+        return lista;
+    }
+
 }
