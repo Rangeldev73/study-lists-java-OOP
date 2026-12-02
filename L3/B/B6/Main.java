@@ -26,7 +26,7 @@ public class Main {
 
     public static void main(String[] args) {
         DespesaMes[] g1 = { new DespesaDia(5, 3, 200.0f), new DespesaMes(3, 100.0f) };
-        DespesaMes[] g2 = { new DespesaMes(3, 500.0f) }; // Total Março: 500
+        DespesaMes[] g2 = { new DespesaMes(3, 500.0f) };
         DespesaMes[] g3 = { new DespesaMes(3, 150.0f), new DespesaMes(4, 900.0f) };
 
         CorrentistaDespesa[] todos = {
