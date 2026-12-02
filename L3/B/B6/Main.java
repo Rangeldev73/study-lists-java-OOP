@@ -25,14 +25,14 @@ public class Main {
     }
 
     public static void main(String[] args) {
-        DespesaMes[] g1 = { new DespesaDia(5, 3, 200.0f), new DespesaMes(3, 100.0f) }; // Total Março: 300
+        DespesaMes[] g1 = { new DespesaDia(5, 3, 200.0f), new DespesaMes(3, 100.0f) };
         DespesaMes[] g2 = { new DespesaMes(3, 500.0f) }; // Total Março: 500
-        DespesaMes[] g3 = { new DespesaMes(3, 150.0f), new DespesaMes(4, 900.0f) }; // Total Março: 150 (Abril ignorado)
+        DespesaMes[] g3 = { new DespesaMes(3, 150.0f), new DespesaMes(4, 900.0f) };
 
         CorrentistaDespesa[] todos = {
-            new CorrentistaDespesa("111", 400.0f, new DespesasIndividuo("111", g1)), // Entra (300 <= 400)
-            new CorrentistaDespesa("222", 300.0f, new DespesasIndividuo("222", g2)), // Não entra (500 > 300)
-            new CorrentistaDespesa("333", 150.0f, new DespesasIndividuo("333", g3))  // Entra (150 <= 150)
+            new CorrentistaDespesa("111", 400.0f, new DespesasIndividuo("111", g1)),
+            new CorrentistaDespesa("222", 300.0f, new DespesasIndividuo("222", g2)),
+            new CorrentistaDespesa("333", 150.0f, new DespesasIndividuo("333", g3))
         };
 
         CorrentistaDespesa[] aprovados = resolve(todos);
